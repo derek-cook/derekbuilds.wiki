@@ -1,6 +1,5 @@
-Personal website 
-
-Ideas:
+# Ideation
+This is just a place to park my thoughts.
 
 ## Stock ticker graph
 
